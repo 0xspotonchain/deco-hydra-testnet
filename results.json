@@ -1,0 +1,15 @@
+{
+  "chain": "Hydra Testnet",
+  "chainId": 8844,
+  "explorer": "https://hydragon.hydrachain.org",
+  "deco": {
+    "address": "0x5f1dF574015C9D044b4C9Ef658cD55aFcC13D783",
+    "tx": "0x90810bfba05f72299e1fbd49237921afebaf693a1f09e0e2ba2a1194353b6ff3",
+    "block": 4312595,
+    "gasUsed": "641777"
+  },
+  "burner": "0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31",
+  "quest": "0x49a2E10221b2e3D25225cDbf489Ab728854a36a2",
+  "evmVersion": "paris",
+  "solc": "0.8.38+commit.1835d247.Emscripten.clang"
+}
