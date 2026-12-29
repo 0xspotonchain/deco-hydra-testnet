@@ -1,0 +1,1 @@
+module.exports={chainId:8844,rpc:'https://rpc-testnet.hydrachain.org',explorer:'https://hydragon.hydrachain.org',faucetApi:'https://faucet-api-testnet.hydrachain.org',faucetApp:'https://testnetapp.hydrachain.org/faucet/',symbol:'tHYDRA',burner:'0xF1d949ed9B0b62508203AB0B91Bf01E73309Ad31',quest:'0x49a2E10221b2e3D25225cDbf489Ab728854a36a2'};
